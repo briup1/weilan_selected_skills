@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "bff49962-5bac-4fbb-857c-51e5e4e85b96",
+  "path": "user-story-splitting",
+  "path_key": "user-story-splitting",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "git@github.com:deanpeters/Product-Manager-Skills.git",
+    "subpath": "skills/user-story-splitting",
+    "branch": null
+  }
+}

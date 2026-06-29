@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "909582c7-3f58-4e88-becf-f2d991f04584",
+  "path": "problem-statement",
+  "path_key": "problem-statement",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "git@github.com:deanpeters/Product-Manager-Skills.git",
+    "subpath": "skills/problem-statement",
+    "branch": null
+  }
+}

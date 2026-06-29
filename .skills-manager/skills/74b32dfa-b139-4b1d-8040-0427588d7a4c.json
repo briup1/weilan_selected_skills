@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "74b32dfa-b139-4b1d-8040-0427588d7a4c",
+  "path": "ai-shaped-readiness-advisor",
+  "path_key": "ai-shaped-readiness-advisor",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "git@github.com:deanpeters/Product-Manager-Skills.git",
+    "subpath": "skills/ai-shaped-readiness-advisor",
+    "branch": null
+  }
+}

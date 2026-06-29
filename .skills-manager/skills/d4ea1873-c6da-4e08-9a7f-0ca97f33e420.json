@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d4ea1873-c6da-4e08-9a7f-0ca97f33e420",
+  "path": "skill-authoring-workflow",
+  "path_key": "skill-authoring-workflow",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "git@github.com:deanpeters/Product-Manager-Skills.git",
+    "subpath": "skills/skill-authoring-workflow",
+    "branch": null
+  }
+}

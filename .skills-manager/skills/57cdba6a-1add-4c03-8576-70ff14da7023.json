@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "57cdba6a-1add-4c03-8576-70ff14da7023",
+  "path": "discovery-process",
+  "path_key": "discovery-process",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "git@github.com:deanpeters/Product-Manager-Skills.git",
+    "subpath": "skills/discovery-process",
+    "branch": null
+  }
+}

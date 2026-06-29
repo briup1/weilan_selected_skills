@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "360c6774-9d0e-498e-ae24-83731c3e7dc9",
+  "path": "problem-framing-canvas",
+  "path_key": "problem-framing-canvas",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "git@github.com:deanpeters/Product-Manager-Skills.git",
+    "subpath": "skills/problem-framing-canvas",
+    "branch": null
+  }
+}

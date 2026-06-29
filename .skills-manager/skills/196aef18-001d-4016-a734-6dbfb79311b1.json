@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "196aef18-001d-4016-a734-6dbfb79311b1",
+  "path": "saas-economics-efficiency-metrics",
+  "path_key": "saas-economics-efficiency-metrics",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "git@github.com:deanpeters/Product-Manager-Skills.git",
+    "subpath": "skills/saas-economics-efficiency-metrics",
+    "branch": null
+  }
+}

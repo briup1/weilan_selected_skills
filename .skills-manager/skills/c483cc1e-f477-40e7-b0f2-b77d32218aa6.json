@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c483cc1e-f477-40e7-b0f2-b77d32218aa6",
+  "path": "repo-analyzer",
+  "path_key": "repo-analyzer",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "skillssh",
+    "ref": "yzddmr6/repo-analyzer/repo-analyzer",
+    "subpath": "skills/repo-analyzer",
+    "branch": null
+  }
+}

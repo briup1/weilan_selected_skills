@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a16f167e-c0f7-41f4-8f95-2732199d4a7d",
+  "path": "openspec-ff-change",
+  "path_key": "openspec-ff-change",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "local",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

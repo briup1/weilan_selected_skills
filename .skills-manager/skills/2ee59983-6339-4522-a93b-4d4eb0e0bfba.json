@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "2ee59983-6339-4522-a93b-4d4eb0e0bfba",
+  "path": "excalidraw-diagram-generator",
+  "path_key": "excalidraw-diagram-generator",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "skillssh",
+    "ref": "github/awesome-copilot/excalidraw-diagram-generator",
+    "subpath": "skills/excalidraw-diagram-generator",
+    "branch": null
+  }
+}

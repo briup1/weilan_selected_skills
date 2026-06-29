@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "db4b9ae6-8e72-49e2-853b-0a9578b080e2",
+  "path": "proto-persona",
+  "path_key": "proto-persona",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "git@github.com:deanpeters/Product-Manager-Skills.git",
+    "subpath": "skills/proto-persona",
+    "branch": null
+  }
+}

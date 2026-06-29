@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "853690c7-de4c-411d-aad5-46bc64f854fe",
+  "path": "workshop-facilitation",
+  "path_key": "workshop-facilitation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "git@github.com:deanpeters/Product-Manager-Skills.git",
+    "subpath": "skills/workshop-facilitation",
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ee4f4aef-5ef6-4a15-86b4-ba9070177b1d",
+  "path": "pol-probe",
+  "path_key": "pol-probe",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "git@github.com:deanpeters/Product-Manager-Skills.git",
+    "subpath": "skills/pol-probe",
+    "branch": null
+  }
+}

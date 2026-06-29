@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "scenario_id": "61851098-4d84-4748-9eb9-24f7699d4b7a",
+  "skill_id": "d7b60fce-2973-4680-a2ca-39852ac08a60",
+  "sort_order": 3,
+  "tools": {
+    "claude_code": true,
+    "codex": true,
+    "continue": true,
+    "cortex": true,
+    "crush": true,
+    "droid": true,
+    "goose": true,
+    "mistral_vibe": true,
+    "opencode": true,
+    "roo_code": true
+  }
+}

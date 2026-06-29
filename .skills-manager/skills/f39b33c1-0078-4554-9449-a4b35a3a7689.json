@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "f39b33c1-0078-4554-9449-a4b35a3a7689",
+  "path": "first-principles-decomposer",
+  "path_key": "first-principles-decomposer",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "skillssh",
+    "ref": "fimoklei/pm-ai-playbook/first-principles-decomposer",
+    "subpath": "skills/productmanagement-skills/first-principles-decomposer",
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "1e095d4e-7bd8-4f57-958c-c64bff76eb06",
+  "path": "context-engineering-advisor",
+  "path_key": "context-engineering-advisor",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "git@github.com:deanpeters/Product-Manager-Skills.git",
+    "subpath": "skills/context-engineering-advisor",
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e6e4676c-5df0-4916-982f-7eaf9dee98b6",
+  "path": "plan-eng-review",
+  "path_key": "plan-eng-review",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "skillssh",
+    "ref": "garrytan/gstack/plan-eng-review",
+    "subpath": "plan-eng-review",
+    "branch": null
+  }
+}

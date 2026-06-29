@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "808f0083-1e58-401b-9f00-5a8ca939fee7",
+  "path": "vp-cpo-readiness-advisor",
+  "path_key": "vp-cpo-readiness-advisor",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "git@github.com:deanpeters/Product-Manager-Skills.git",
+    "subpath": "skills/vp-cpo-readiness-advisor",
+    "branch": null
+  }
+}

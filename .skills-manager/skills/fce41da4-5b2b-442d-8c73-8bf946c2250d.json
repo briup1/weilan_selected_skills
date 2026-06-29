@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "fce41da4-5b2b-442d-8c73-8bf946c2250d",
+  "path": "tavily-crawl",
+  "path_key": "tavily-crawl",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

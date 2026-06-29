@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "2e3babe2-cd2b-4b4d-9eb3-70cc2885a574",
+  "path": "tam-sam-som-calculator",
+  "path_key": "tam-sam-som-calculator",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "git@github.com:deanpeters/Product-Manager-Skills.git",
+    "subpath": "skills/tam-sam-som-calculator",
+    "branch": null
+  }
+}

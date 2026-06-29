@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "bdc43702-cbfe-486a-a3a7-53c9c5fc754a",
+  "path": "positioning-workshop",
+  "path_key": "positioning-workshop",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "git@github.com:deanpeters/Product-Manager-Skills.git",
+    "subpath": "skills/positioning-workshop",
+    "branch": null
+  }
+}

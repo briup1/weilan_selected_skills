@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "25ad00a1-aed6-4f7f-be1f-78017f30353a",
+  "path": "product-strategy-session",
+  "path_key": "product-strategy-session",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "git@github.com:deanpeters/Product-Manager-Skills.git",
+    "subpath": "skills/product-strategy-session",
+    "branch": null
+  }
+}

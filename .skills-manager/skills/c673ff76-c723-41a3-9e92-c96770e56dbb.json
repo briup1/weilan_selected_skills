@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c673ff76-c723-41a3-9e92-c96770e56dbb",
+  "path": "skill-creator",
+  "path_key": "skill-creator",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "skillssh",
+    "ref": "composiohq/awesome-claude-skills/skill-creator",
+    "subpath": "skill-creator",
+    "branch": null
+  }
+}

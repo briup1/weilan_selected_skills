@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e344acea-7881-4b08-bba3-05481cbf0ec5",
+  "path": "director-readiness-advisor",
+  "path_key": "director-readiness-advisor",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "git@github.com:deanpeters/Product-Manager-Skills.git",
+    "subpath": "skills/director-readiness-advisor",
+    "branch": null
+  }
+}

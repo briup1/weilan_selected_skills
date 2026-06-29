@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "79bd8bbe-90fb-4079-b3d1-09cf67564124",
+  "path": "context7",
+  "path_key": "context7",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "skillssh",
+    "ref": "intellectronica/agent-skills/context7",
+    "subpath": "skills/context7",
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "1f816bde-1218-4496-8c12-f634e1001c82",
+  "path": "epic-hypothesis",
+  "path_key": "epic-hypothesis",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "git@github.com:deanpeters/Product-Manager-Skills.git",
+    "subpath": "skills/epic-hypothesis",
+    "branch": null
+  }
+}

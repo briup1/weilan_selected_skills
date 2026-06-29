@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "fc1a0dfb-d194-4d86-927d-f60e7f3c79a1",
+  "path": "acquisition-channel-advisor",
+  "path_key": "acquisition-channel-advisor",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "git@github.com:deanpeters/Product-Manager-Skills.git",
+    "subpath": "skills/acquisition-channel-advisor",
+    "branch": null
+  }
+}

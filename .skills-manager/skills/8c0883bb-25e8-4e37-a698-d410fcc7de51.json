@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "8c0883bb-25e8-4e37-a698-d410fcc7de51",
+  "path": "altitude-horizon-framework",
+  "path_key": "altitude-horizon-framework",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "git@github.com:deanpeters/Product-Manager-Skills.git",
+    "subpath": "skills/altitude-horizon-framework",
+    "branch": null
+  }
+}

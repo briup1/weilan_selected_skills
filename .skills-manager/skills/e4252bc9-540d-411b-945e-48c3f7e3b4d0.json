@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e4252bc9-540d-411b-945e-48c3f7e3b4d0",
+  "path": "openspec-propose",
+  "path_key": "openspec-propose",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "local",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "19abf20f-e2a4-48d8-a337-36ae9d49d8e4",
+  "path": "openspec-apply-change",
+  "path_key": "openspec-apply-change",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "local",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

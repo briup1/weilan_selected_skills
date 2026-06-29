@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "3d494a8b-7fb2-4ad8-b755-7d7fd2f86945",
+  "path": "recommendation-canvas",
+  "path_key": "recommendation-canvas",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "git@github.com:deanpeters/Product-Manager-Skills.git",
+    "subpath": "skills/recommendation-canvas",
+    "branch": null
+  }
+}

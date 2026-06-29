@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a28ebea2-55d5-4b85-adf4-d00d069a3493",
+  "path": "requesting-code-review",
+  "path_key": "requesting-code-review",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "skillssh",
+    "ref": "obra/superpowers/requesting-code-review",
+    "subpath": "skills/requesting-code-review",
+    "branch": null
+  }
+}

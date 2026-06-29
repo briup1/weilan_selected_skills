@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e155dcd9-8c66-4f2e-a19f-77902ba13e57",
+  "path": "brainstorming",
+  "path_key": "brainstorming",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "local",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

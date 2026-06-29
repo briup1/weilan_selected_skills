@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d7b60fce-2973-4680-a2ca-39852ac08a60",
+  "path": "writing-plans",
+  "path_key": "writing-plans",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "skillssh",
+    "ref": "obra/superpowers/writing-plans",
+    "subpath": "skills/writing-plans",
+    "branch": null
+  }
+}

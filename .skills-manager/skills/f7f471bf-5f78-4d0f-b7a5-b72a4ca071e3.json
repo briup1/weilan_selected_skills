@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "f7f471bf-5f78-4d0f-b7a5-b72a4ca071e3",
+  "path": "opportunity-solution-tree",
+  "path_key": "opportunity-solution-tree",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "git@github.com:deanpeters/Product-Manager-Skills.git",
+    "subpath": "skills/opportunity-solution-tree",
+    "branch": null
+  }
+}

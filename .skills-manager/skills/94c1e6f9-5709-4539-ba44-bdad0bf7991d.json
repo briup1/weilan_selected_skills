@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "94c1e6f9-5709-4539-ba44-bdad0bf7991d",
+  "path": "openspec-sync-specs",
+  "path_key": "openspec-sync-specs",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "local",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

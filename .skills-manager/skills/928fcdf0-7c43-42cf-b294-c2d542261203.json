@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "928fcdf0-7c43-42cf-b294-c2d542261203",
+  "path": "tavily-extract",
+  "path_key": "tavily-extract",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

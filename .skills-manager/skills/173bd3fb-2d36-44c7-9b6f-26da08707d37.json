@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "173bd3fb-2d36-44c7-9b6f-26da08707d37",
+  "path": "saas-revenue-growth-metrics",
+  "path_key": "saas-revenue-growth-metrics",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "git@github.com:deanpeters/Product-Manager-Skills.git",
+    "subpath": "skills/saas-revenue-growth-metrics",
+    "branch": null
+  }
+}

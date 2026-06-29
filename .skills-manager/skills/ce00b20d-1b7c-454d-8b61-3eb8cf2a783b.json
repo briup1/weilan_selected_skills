@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ce00b20d-1b7c-454d-8b61-3eb8cf2a783b",
+  "path": "prd-development",
+  "path_key": "prd-development",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "git@github.com:deanpeters/Product-Manager-Skills.git",
+    "subpath": "skills/prd-development",
+    "branch": null
+  }
+}

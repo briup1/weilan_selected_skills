@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "62cd0500-d199-45c3-8252-e6c9a6c7ee0f",
+  "path": "positioning-statement",
+  "path_key": "positioning-statement",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "git@github.com:deanpeters/Product-Manager-Skills.git",
+    "subpath": "skills/positioning-statement",
+    "branch": null
+  }
+}

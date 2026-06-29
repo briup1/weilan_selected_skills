@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "f8bed09f-8011-4e5c-94f7-a89340483d35",
+  "path": "epic-breakdown-advisor",
+  "path_key": "epic-breakdown-advisor",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "git@github.com:deanpeters/Product-Manager-Skills.git",
+    "subpath": "skills/epic-breakdown-advisor",
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "eff202f5-aee8-48fa-aab0-a8e262709bcd",
+  "path": "openspec-continue-change",
+  "path_key": "openspec-continue-change",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "local",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

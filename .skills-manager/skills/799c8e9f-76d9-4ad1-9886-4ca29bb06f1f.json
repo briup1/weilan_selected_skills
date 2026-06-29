@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "799c8e9f-76d9-4ad1-9886-4ca29bb06f1f",
+  "path": "business-health-diagnostic",
+  "path_key": "business-health-diagnostic",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "git@github.com:deanpeters/Product-Manager-Skills.git",
+    "subpath": "skills/business-health-diagnostic",
+    "branch": null
+  }
+}

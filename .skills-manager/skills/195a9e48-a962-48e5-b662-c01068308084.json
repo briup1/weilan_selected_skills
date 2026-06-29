@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "195a9e48-a962-48e5-b662-c01068308084",
+  "path": "pestel-analysis",
+  "path_key": "pestel-analysis",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "git@github.com:deanpeters/Product-Manager-Skills.git",
+    "subpath": "skills/pestel-analysis",
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "47fe0e87-a98a-44eb-905b-cc0291712e73",
+  "path": "openspec-bulk-archive-change",
+  "path_key": "openspec-bulk-archive-change",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "local",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

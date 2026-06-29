@@ -1,0 +1,8 @@
+{
+  "schema_version": 1,
+  "scenario_id": "e340606c-09ce-4f99-ba34-fd3d98b0f276",
+  "name": "python项目开发",
+  "description": "Default startup scenario",
+  "icon": "folder-git-2",
+  "sort_order": 0
+}

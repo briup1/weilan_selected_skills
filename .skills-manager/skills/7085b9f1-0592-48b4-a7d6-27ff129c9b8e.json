@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "7085b9f1-0592-48b4-a7d6-27ff129c9b8e",
+  "path": "executive-onboarding-playbook",
+  "path_key": "executive-onboarding-playbook",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "git@github.com:deanpeters/Product-Manager-Skills.git",
+    "subpath": "skills/executive-onboarding-playbook",
+    "branch": null
+  }
+}

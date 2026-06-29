@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "fbe1a2c3-eec0-4b9e-9baf-0c54cb9322c8",
+  "path": "prioritization-advisor",
+  "path_key": "prioritization-advisor",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "git@github.com:deanpeters/Product-Manager-Skills.git",
+    "subpath": "skills/prioritization-advisor",
+    "branch": null
+  }
+}

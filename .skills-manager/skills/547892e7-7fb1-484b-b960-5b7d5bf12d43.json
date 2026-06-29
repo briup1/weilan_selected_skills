@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "547892e7-7fb1-484b-b960-5b7d5bf12d43",
+  "path": "press-release",
+  "path_key": "press-release",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "git@github.com:deanpeters/Product-Manager-Skills.git",
+    "subpath": "skills/press-release",
+    "branch": null
+  }
+}

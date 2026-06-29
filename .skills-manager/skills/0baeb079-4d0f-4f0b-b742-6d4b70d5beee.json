@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "0baeb079-4d0f-4f0b-b742-6d4b70d5beee",
+  "path": "user-story",
+  "path_key": "user-story",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "git@github.com:deanpeters/Product-Manager-Skills.git",
+    "subpath": "skills/user-story",
+    "branch": null
+  }
+}

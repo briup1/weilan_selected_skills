@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "83f1600c-501e-4d65-8501-723b24d5f88c",
+  "path": "openspec-explore",
+  "path_key": "openspec-explore",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "local",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

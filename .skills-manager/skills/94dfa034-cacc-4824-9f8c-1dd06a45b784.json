@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "94dfa034-cacc-4824-9f8c-1dd06a45b784",
+  "path": "finance-based-pricing-advisor",
+  "path_key": "finance-based-pricing-advisor",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "git@github.com:deanpeters/Product-Manager-Skills.git",
+    "subpath": "skills/finance-based-pricing-advisor",
+    "branch": null
+  }
+}

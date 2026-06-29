@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c45271bc-4d3d-4f40-b1d7-7f1909544a34",
+  "path": "openspec-verify-change",
+  "path_key": "openspec-verify-change",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "local",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

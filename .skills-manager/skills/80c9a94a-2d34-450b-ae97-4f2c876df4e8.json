@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "80c9a94a-2d34-450b-ae97-4f2c876df4e8",
+  "path": "roadmap-planning",
+  "path_key": "roadmap-planning",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "git@github.com:deanpeters/Product-Manager-Skills.git",
+    "subpath": "skills/roadmap-planning",
+    "branch": null
+  }
+}

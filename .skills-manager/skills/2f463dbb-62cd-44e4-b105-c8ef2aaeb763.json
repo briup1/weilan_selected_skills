@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "2f463dbb-62cd-44e4-b105-c8ef2aaeb763",
+  "path": "html-diagram",
+  "path_key": "html-diagram",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "skillssh",
+    "ref": "plannotator/effective-html/html-diagram",
+    "subpath": "skills/html-diagram",
+    "branch": null
+  }
+}

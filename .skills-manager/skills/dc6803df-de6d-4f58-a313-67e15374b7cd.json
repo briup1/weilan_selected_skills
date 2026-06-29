@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "dc6803df-de6d-4f58-a313-67e15374b7cd",
+  "path": "tavily-best-practices",
+  "path_key": "tavily-best-practices",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

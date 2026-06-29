@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "6dc98f6e-7f34-45e7-9664-b170933c2495",
+  "path": "gstack",
+  "path_key": "gstack",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

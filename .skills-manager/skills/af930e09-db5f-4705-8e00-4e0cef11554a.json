@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "af930e09-db5f-4705-8e00-4e0cef11554a",
+  "path": "lean-ux-canvas",
+  "path_key": "lean-ux-canvas",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "git@github.com:deanpeters/Product-Manager-Skills.git",
+    "subpath": "skills/lean-ux-canvas",
+    "branch": null
+  }
+}

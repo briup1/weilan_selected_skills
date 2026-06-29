@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ae33ecf7-bc11-4b2a-b6b9-ef8d34a7eb5a",
+  "path": "finance-metrics-quickref",
+  "path_key": "finance-metrics-quickref",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "git@github.com:deanpeters/Product-Manager-Skills.git",
+    "subpath": "skills/finance-metrics-quickref",
+    "branch": null
+  }
+}

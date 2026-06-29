@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "fc3dac6f-0818-4eb7-ae78-2defa84e48c5",
+  "path": "eol-message",
+  "path_key": "eol-message",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "git@github.com:deanpeters/Product-Manager-Skills.git",
+    "subpath": "skills/eol-message",
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "da09bdbe-1924-4e6c-bbae-c7ba3b4efa67",
+  "path": "feature-investment-advisor",
+  "path_key": "feature-investment-advisor",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "git@github.com:deanpeters/Product-Manager-Skills.git",
+    "subpath": "skills/feature-investment-advisor",
+    "branch": null
+  }
+}

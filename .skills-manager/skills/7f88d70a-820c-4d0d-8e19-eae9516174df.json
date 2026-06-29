@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "7f88d70a-820c-4d0d-8e19-eae9516174df",
+  "path": "ios-application-dev",
+  "path_key": "ios-application-dev",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "local",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

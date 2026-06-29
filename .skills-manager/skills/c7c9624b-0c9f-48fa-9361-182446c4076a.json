@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c7c9624b-0c9f-48fa-9361-182446c4076a",
+  "path": "storyboard",
+  "path_key": "storyboard",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "git@github.com:deanpeters/Product-Manager-Skills.git",
+    "subpath": "skills/storyboard",
+    "branch": null
+  }
+}

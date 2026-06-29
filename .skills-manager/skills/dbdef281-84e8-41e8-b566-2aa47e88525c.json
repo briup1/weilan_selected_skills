@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "dbdef281-84e8-41e8-b566-2aa47e88525c",
+  "path": "jobs-to-be-done",
+  "path_key": "jobs-to-be-done",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "git@github.com:deanpeters/Product-Manager-Skills.git",
+    "subpath": "skills/jobs-to-be-done",
+    "branch": null
+  }
+}

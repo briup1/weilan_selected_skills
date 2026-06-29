@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "fd9b7dd9-762c-4ed6-9b90-ba5c3a7452ba",
+  "path": "customer-journey-mapping-workshop",
+  "path_key": "customer-journey-mapping-workshop",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "git@github.com:deanpeters/Product-Manager-Skills.git",
+    "subpath": "skills/customer-journey-mapping-workshop",
+    "branch": null
+  }
+}

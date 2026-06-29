@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "70503879-6b97-42f6-b018-f606512df8b6",
+  "path": "discovery-interview-prep",
+  "path_key": "discovery-interview-prep",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "git@github.com:deanpeters/Product-Manager-Skills.git",
+    "subpath": "skills/discovery-interview-prep",
+    "branch": null
+  }
+}
